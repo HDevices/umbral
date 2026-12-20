@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Arco de umbral -->
+    <path
+        android:fillColor="#E8B15C"
+        android:fillType="evenOdd"
+        android:pathData="M32,82 L32,52 A22,22 0 0,1 76,52 L76,82 L67,82 L67,52 A13,13 0 0,0 41,52 L41,82 Z" />
+    <!-- Luz al otro lado -->
+    <path
+        android:fillColor="#FFF1D6"
+        android:pathData="M54,44 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <!-- Línea del umbral -->
+    <path
+        android:fillColor="#C98A2E"
+        android:pathData="M26,84 L82,84 L82,88 L26,88 Z" />
+</vector>

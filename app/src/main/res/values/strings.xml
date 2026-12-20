@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Umbral</string>
+    <string name="gate_overline">UMBRAL</string>
+    <string name="gate_question">¿A qué vienes?</string>
+    <string name="gate_subtitle">Antes de entrar en %1$s</string>
+    <string name="gate_search">A buscar algo</string>
+    <string name="gate_flee">A huir de algo</string>
+</resources>
